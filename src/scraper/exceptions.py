@@ -1,0 +1,2 @@
+class MalformedUrlException(Exception):
+    pass
